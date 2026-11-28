@@ -44,7 +44,7 @@ Get-FileHash Claude-OS-1.2.iso -Algorithm SHA256
 
 ## Installation
 
-1. **Écrire l'image sur une clé USB.** Toutes les données de la clé seront effacées.
+1. **Écrire l'image sur une clé USB.** **Toutes** les données de la clé seront effacées.
    - Rufus (Windows) : à la fin du choix de l'image, sélectionnez le mode **Image DD**, pas « Image ISO ».
    - balenaEtcher (Windows, macOS, Linux) : sélectionnez l'ISO et la clé, c'est tout.
    - Linux : `sudo dd if=Claude-OS-1.2.iso of=/dev/sdX bs=4M status=progress conv=fsync` (remplacez `sdX` par votre clé, vérifiez-la avec `lsblk`).
