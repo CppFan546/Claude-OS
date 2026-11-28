@@ -1,4 +1,4 @@
-# Claude OS
+# **Claude OS*
 
 Un système Linux prêt à l'emploi, basé sur Ubuntu 24.04 LTS. On branche la clé, on démarre, et tout fonctionne : Internet, pavé tactile, installeur.
 
@@ -54,7 +54,7 @@ Get-FileHash Claude-OS-1.2.iso -Algorithm SHA256
 
 ## Problèmes courants
 
-**« Welcome to GRUB! » puis l'ordinateur redémarre.**
+**« Welcome to GRUB! » puis l'ordinateur redémarre sur le système principal .**
 La clé a été écrite en mode ISO. Recommencez avec Rufus en mode **Image DD**, ou utilisez balenaEtcher.
 
 **L'écran reste noir ou le logo n'apparaît pas.**
