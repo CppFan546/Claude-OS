@@ -1,4 +1,4 @@
-# **Claude OS*
+# *Claude OS*
 
 Un système Linux prêt à l'emploi, basé sur Ubuntu 24.04 LTS. On branche la clé, on démarre, et tout fonctionne : Internet, pavé tactile, installeur.
 
