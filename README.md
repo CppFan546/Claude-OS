@@ -2,7 +2,7 @@
 
 Un système Linux prêt à l'emploi, basé sur Ubuntu 24.04 LTS. On branche la clé, on démarre, et tout fonctionne : Internet, pavé tactile, installeur.
 
-**Télécharger Claude OS 1.2 sur le site officiel : (https://claude-os.space-z.ai/)* (1,2 Go)
+Télécharger Claude OS 1.2 sur le site officiel : **(https://claude-os.space-z.ai/)* (1,2 Go)
 
 ## Ce que contient la version 1.2
 
